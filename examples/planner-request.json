@@ -1,0 +1,15 @@
+{
+  "task_id": "todo-demo",
+  "round": 1,
+  "request_id": "todo-plan-1",
+  "kind": "planner_request",
+  "payload": {
+    "original_user_request": "Add completed and pending counts to a line-based todo summary.",
+    "constraints": ["Preserve total for legacy lists", "No dependencies"],
+    "acceptance_criteria": ["Total equals completed plus pending"],
+    "relevant_facts": [],
+    "previous_results": [],
+    "open_questions": []
+  }
+}
+
